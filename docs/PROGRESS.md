@@ -87,3 +87,8 @@
 - Ran the full pytest suite with `FINAA_VALIDATE_RAW=1`. All 18 tests passed in 105.75 seconds. AppTest rendered all six Streamlit pages against the fresh load. Pipeline and test output is in `docs/pipeline_audit.log`.
 - Added `docs/insights_and_recommendations.md`, `docs/insights_evidence.txt`, and `docs/RESUME_CLAIM_AUDIT.md`. Expanded `README.md` with architecture, Windows setup, target commands, dashboard instructions, screenshots placeholders, and KPI definitions. Checked the relative evidence links in all three documents.
 - The Power BI dashboard claim is partial. The package is reproducible from PostgreSQL, and the report still requires manual assembly and DAX-engine verification in Desktop.
+
+## 2026-11-30 — GitHub publication
+
+- Published the approved project files to `origin/main` at `cb0f583` and checked that GitHub returned the same commit. The original remote commit and README introduction were preserved.
+- Reviewed the staged content and fetched history before publication. The matches were configuration references and an empty placeholder. The pushed tree contained the example configuration and the two data-directory placeholders. Credentials, virtual environments, and all generated CSVs stayed local.
