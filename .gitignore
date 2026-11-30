@@ -1,0 +1,54 @@
+# Local credentials and private keys
+.env
+.env.*
+!/.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+.streamlit/secrets.toml
+
+# Environments, caches, and editor settings
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Local databases and data dumps
+pgdata/
+*.dump
+*.backup
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sql
+!/sql/01_create_schemas.sql
+!/sql/01_schema.sql
+!/sql/02_metrics_definitions.sql
+!/sql/03_funnel_cohort.sql
+!/sql/04_reliability.sql
+*.sql.gz
+*.sql.zip
+
+# Generated data. Keep only directory placeholders.
+/data/raw/*
+!/data/raw/.gitkeep
+/data/exports/*
+!/data/exports/.gitkeep
+
+# OS and editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*~
